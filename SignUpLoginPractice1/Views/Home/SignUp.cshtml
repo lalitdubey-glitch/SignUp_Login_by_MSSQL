@@ -1,0 +1,137 @@
+﻿
+<div class="container border border-1 rounded">
+    <h1 class="text-center my-3 text-success"> Sign Up </h1>
+    <div class="row">
+       <form id="SignUpForm" enctype="multipart/form-data" method="post">
+            <div class="col-lg-6 col-md-12 col-sm-12 mx-auto">
+                <input type="text" name="id" id="id" class="form-control" readonly/>
+                <label>Name</label>
+                <input type="text" name="name" id="name" class="form-control" required />
+                <span class="text-danger" style="display:none;">Please Enter Name</span>
+
+                <label>Email</label>
+                <input type="email" name="email" id="email" class="form-control" required />
+                <span class="text-danger" style="display:none;">Please Enter Email</span>
+
+                <label>Password</label>
+                <div class="input-group">
+                    <input type="password" name="pass" id="pass" class="form-control"/>
+                    <input type="button" id="ShowHidePass"  class="btn btn-primary rounded" value="Show"/>
+                </div>
+                <span class="text-danger" style="display:none;">Please Enter Password</span>
+
+                <label>Gender</label>
+                <div class="border border-2 p-1  rounded">
+                    <label>
+                        <input type="radio" name="gender" id="male" value="male" class="form-check-input" /> Male
+                    </label>
+                    <label>
+                        <input type="radio" name="gender" id="female" value="female" class="form-check-input" /> Female
+                    </label>
+                    <label>
+                        <input type="radio" name="gender" id="other" value="other" class="form-check-input" /> Other
+                    </label>
+                </div>
+
+                <label>Hobby</label>
+                <div class="border border-2 p-1  rounded">
+                    <label>
+                        <input type="checkbox" name="hobby" id="cricket" value="cricket" class="form-check-input" /> 🏏 Cricket
+                    </label>
+                    <label>
+                        <input type="checkbox" name="hobby" id="hockey" value="hockey" class="form-check-input" /> 🏑 Hockey
+                    </label>
+                    <label>
+                        <input type="checkbox" name="hobby" id="football" value="football" class="form-check-input" /> ⚽ Football
+                    </label>
+                    <label>
+                        <input type="checkbox" name="hobby" id="chess" value="chess" class="form-check-input" /> ♟️Chess
+                    </label>
+                    <label>
+                        <input type="checkbox" name="hobby" id="swimming" value="swimming" class="form-check-input" />🏊 Swimming
+                    </label>
+                </div>
+
+                <label>Profession</label>
+                <select class="form-select" id="profession" name="profession">
+                    <option disabled selected>---Choose Your Profession---</option>
+                    <option value="front-end_developer">Front-end Developer</option>
+                    <option value="designer">Designer</option>
+                    <option value="backend_developer">Backend Developer</option>
+                    <option value="UI/UX">UI/UX</option>
+                </select>
+
+                <label for="dob">Date Of Birth</label>
+                <input type="date" name="dob" id="dob" onclick="showPicker();" class="form-control" />
+
+               
+               <div class="row">
+                   <div class="col-6">
+                        <label>Profile Image</label>
+                        <input type="file" name="img" id="img" accept="image/*" class="form-control" /> 
+                   </div>
+                   <div class="col-6">
+                       
+                        <img src="" style="display:none;" height="100px" width="100px" class="img-thumbnail" id="PrvImg" />
+                   </div>
+               </div>
+
+                <div class="row">
+                    <div class="col-6">
+                        <label>Pincode</label>
+                        <div class="input-group">
+                            <span class="input-group">
+                                <input type="text" name="pincode" id="pincode" class="form-control" />
+                                <input type="button" value="Fetch" onclick="Pincode();" class="btn btn-outline-primary" /> 
+                            </span>
+                        </div>
+                    </div>
+                    <div class="col-6">
+                        <label>State</label>
+                        <input type="text" name="state" id="state" class="form-control" readonly />
+                    </div>
+                </div>
+
+                <div class="row">
+                    <div class="col-6">
+                        <label>District</label>
+                        <input type="text" name="dist" id="dist" class="form-control" readonly />
+                    </div>
+                    <div class="col-6">
+                        <label>Village</label>
+                        <select class="form-select" name="vill" id="vill">
+                            <option selected disabled>---Select Village---</option>
+                        </select>
+                    </div>
+                </div>
+
+                <input type="button" value="Save" id="save" class="btn btn-success my-3" />
+            </div>
+       </form>
+    </div>
+</div>
+
+<div class="table-responsive">
+    <table class="table table-bordered table-hover my-5 text-center table-success" id="table">
+        <thead class="table-dark">
+            <tr>
+                <td>SR</td>
+                <td>ID</td>
+                <td>NAME</td>
+                <td>EMAIL</td>
+                <td>GENDER</td>
+                <td>HOBBY</td>
+                <td>PROFESSION</td>
+                <td>DOB</td>
+                <td>PROFILE</td>
+                <td>PINCODE</td>
+                <td>STATE</td>
+                <td>DISTRICT</td>
+                <td>VILLAGE</td>
+                <td>Reg Date</td>
+                <td>ACTION'S</td>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+</div>
